@@ -72,7 +72,7 @@
         }
 
         .card {
-            background: white;
+            background: Red;
             padding: 25px;
             border-radius: 12px;
             box-shadow: 0 4px 15px #0000000c;
@@ -135,7 +135,7 @@
 
         button {
             background: #2563eb;
-            color: white;
+            color: yellow;
             border: none;
             padding: 13px 25px;
             border-radius: 8px;
@@ -166,7 +166,7 @@
 <body>
 
 <header>
-    <h1>🚀 SUMATHIGOWDAS DEVOPS DASHBOARD</h1>
+    <h1>🚀 SUMATHI K GOWDAS DEVOPS DASHBOARD</h1>
     <p>Continuous Integration & Continuous Deployment Platform</p>
 </header>
 
@@ -180,7 +180,7 @@
 <div class="container">
 
     <div class="welcome">
-        <h2>Welcome to Nutri Solutions!</h2>
+        <h2>Welcome to Nutri Solutions pvt lmt!</h2>
         <p>
             Successfully deployed our Java application
             using GitHub, Jenkins, Maven and Apache Tomcat.
