@@ -166,7 +166,7 @@
 <body>
 
 <header>
-    <h1>🚀 SUMATHI DEVOPS DASHBOARD</h1>
+    <h1>🚀 SUMATHIGOWDAS DEVOPS DASHBOARD</h1>
     <p>Continuous Integration & Continuous Deployment Platform</p>
 </header>
 
